@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Утренний обзвон — 8 демо автосервисов Владивостока</title>
+<meta name="description" content="Рабочий список для утреннего обзвона: восемь демо-лендингов автосервисов Владивостока — название, адрес, телефон и прямая ссылка на демо.">
+<meta name="theme-color" content="#101215">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23101215'/%3E%3Cpath d='M14 47 32 17l18 30' fill='none' stroke='%23F4632B' stroke-width='7'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Golos+Text:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#101215; --graphite:#171A1E; --steel:#22262C;
+    --paper:#E9EBEE; --dim:#A6AEB8; --mute:#848D99;
+    --line:rgba(233,237,242,.09); --line-strong:rgba(233,237,242,.17);
+    --accent:#F4632B; --accent-ink:#14161A; --accent-soft:rgba(244,99,43,.12);
+    --ok:#7FB069;
+    --display:'Oswald','Arial Narrow',system-ui,sans-serif;
+    --body:'Golos Text',system-ui,-apple-system,'Segoe UI',sans-serif;
+    --mono:'IBM Plex Mono',ui-monospace,Consolas,monospace;
+    --r:3px;
+    --ease:cubic-bezier(.22,.61,.24,1);
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{margin:0;background:var(--ink);color:var(--paper);font:400 17px/1.55 var(--body);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  h1,h2,p,ol,li{margin:0}
+  ol{padding:0;list-style:none}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  svg{display:block}
+  ::selection{background:var(--accent);color:var(--accent-ink)}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+  .wrap{width:100%;max-width:1240px;margin:0 auto;padding:0 clamp(20px,4vw,40px)}
+  .mono{font-family:var(--mono);font-size:11px;line-height:1.4;letter-spacing:.09em;text-transform:uppercase;color:var(--mute)}
+  .num{font-family:var(--mono);font-variant-numeric:tabular-nums;letter-spacing:.01em}
+  .dim{color:var(--mute)}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* Шапка */
+  .head{position:sticky;top:0;z-index:50;background:rgba(16,18,21,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+  .head__in{display:flex;align-items:center;gap:20px;min-height:66px;padding-top:10px;padding-bottom:10px}
+  .brand{display:flex;align-items:center;gap:11px;font-family:var(--display);font-weight:500;font-size:clamp(17px,2vw,20px);letter-spacing:-.01em;line-height:1;white-space:nowrap}
+  .brand svg{width:22px;height:22px;flex:none}
+  .head__note{margin-left:auto;text-align:right;white-space:nowrap}
+  .head__note b{color:var(--dim);font-weight:500}
+
+  /* Первый экран */
+  .hero{padding-block:clamp(40px,6vw,72px) clamp(26px,3.4vw,40px)}
+  .hero__kicker{display:flex;align-items:center;gap:12px;margin-bottom:20px}
+  .hero__kicker::before{content:"";width:34px;height:1px;background:var(--accent)}
+  h1{font-family:var(--display);font-weight:500;font-size:clamp(38px,6.4vw,76px);line-height:.98;letter-spacing:-.018em;text-transform:uppercase;max-width:14ch}
+  h1 em{font-style:normal;color:var(--accent)}
+  .hero__lead{max-width:58ch;margin-top:22px;color:var(--dim);font-size:clamp(15px,1.5vw,18px)}
+  .hero__meta{display:flex;flex-wrap:wrap;align-items:center;gap:clamp(16px,3vw,40px);margin-top:30px;padding-top:22px;border-top:1px solid var(--line)}
+  .stat{display:flex;align-items:baseline;gap:9px}
+  .stat strong{font-family:var(--display);font-weight:500;font-size:26px;line-height:1}
+  .stat span{font-size:13px;color:var(--mute)}
+  .hero__tools{display:flex;flex-wrap:wrap;gap:10px;margin-left:auto}
+
+  /* Кнопки */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:46px;padding:0 18px;border:1px solid var(--line-strong);border-radius:var(--r);font-size:15px;font-weight:500;line-height:1;white-space:nowrap;transition:background-color .18s var(--ease),border-color .18s var(--ease),color .18s var(--ease),filter .18s var(--ease)}
+  .btn svg{width:15px;height:15px;flex:none}
+  .btn--primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+  .btn--primary:hover{filter:brightness(.94) saturate(1.04)}
+  .btn--ghost{color:var(--dim)}
+  .btn--ghost:hover{border-color:var(--line-strong);background:var(--graphite);color:var(--paper)}
+  .btn--sm{height:40px;padding:0 14px;font-size:14px}
+  .btn[data-copied="1"]{border-color:var(--ok);color:var(--ok)}
+
+  /* Прогресс */
+  .progress{display:flex;align-items:center;gap:16px;margin-bottom:8px;padding-bottom:18px}
+  .progress__count{font-family:var(--mono);font-size:13px;letter-spacing:.02em;white-space:nowrap;color:var(--dim)}
+  .progress__count b{color:var(--paper);font-weight:500}
+  .progress__bar{position:relative;flex:1;height:3px;background:var(--steel);border-radius:2px;overflow:hidden}
+  .progress__bar i{position:absolute;inset:0 auto 0 0;width:0;background:var(--accent);transition:width .35s var(--ease)}
+  .progress__reset{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);padding:6px 4px;transition:color .18s var(--ease)}
+  .progress__reset:hover{color:var(--accent)}
+
+  /* Список */
+  .sheet{border-top:1px solid var(--line-strong);padding-bottom:clamp(50px,7vw,90px)}
+  .sheet__head{display:grid;grid-template-columns:26px 38px 1fr 132px 212px 108px;gap:20px;padding:14px 0 13px;border-bottom:1px solid var(--line)}
+  .sheet__head span:nth-child(4),.sheet__head span:nth-child(5){text-align:left}
+  .sheet__head span:last-child{text-align:right}
+
+  .row{position:relative;display:grid;grid-template-columns:26px 38px 1fr 132px 212px 108px;gap:20px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line);transition:background-color .18s var(--ease)}
+  .row:hover{background:rgba(233,237,242,.018)}
+  .row__num{color:var(--mute);font-size:12px;letter-spacing:.06em;transition:color .18s var(--ease)}
+  .row__name{font-family:var(--display);font-weight:500;font-size:clamp(19px,2vw,23px);line-height:1.12;letter-spacing:-.005em}
+  .row__addr{margin-top:3px;font-size:14px;line-height:1.4;color:var(--mute)}
+  .row__rating{display:flex;flex-direction:column;gap:2px;line-height:1.2}
+  .row__rating .num{font-size:17px;color:var(--paper)}
+  .row__rating em{font-style:normal;font-family:var(--body);font-size:12.5px;color:var(--mute);letter-spacing:0}
+  .row__rating .dim{color:var(--mute)}
+  .row__phone{font-size:15.5px;font-weight:500;color:var(--paper);white-space:nowrap;transition:color .18s var(--ease);justify-self:start}
+  .row__phone:hover{color:var(--accent)}
+  .row__act{display:flex;justify-content:flex-end}
+
+  /* Чекбокс «дозвонился» */
+  .check{position:relative;display:block;width:26px;height:26px;cursor:pointer}
+  .check input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+  .check__box{position:absolute;inset:0;border:1px solid var(--line-strong);border-radius:var(--r);background:transparent;transition:background-color .15s var(--ease),border-color .15s var(--ease)}
+  .check__box::after{content:"";position:absolute;left:50%;top:47%;width:10px;height:5px;border-left:2px solid var(--accent-ink);border-bottom:2px solid var(--accent-ink);transform:translate(-50%,-50%) rotate(-45deg);opacity:0;transition:opacity .12s var(--ease)}
+  .check input:checked + .check__box{background:var(--accent);border-color:var(--accent)}
+  .check input:checked + .check__box::after{opacity:1}
+  .check input:focus-visible + .check__box{outline:2px solid var(--accent);outline-offset:3px}
+
+  .row.is-done .row__name{color:var(--mute)}
+  .row.is-done .row__num{color:var(--accent)}
+  .row.is-done .row__phone{color:var(--dim)}
+
+  /* Подвал */
+  .foot{padding-block:26px 40px;border-top:1px solid var(--line-strong)}
+  .foot p{max-width:72ch;font-size:13px;line-height:1.6;color:var(--mute)}
+  .foot p + p{margin-top:8px}
+  .foot a{color:var(--dim);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line-strong)}
+  .foot a:hover{color:var(--paper)}
+
+  .toast{position:fixed;left:50%;bottom:24px;z-index:80;transform:translate(-50%,14px);opacity:0;pointer-events:none;background:var(--steel);border:1px solid var(--line-strong);border-radius:var(--r);padding:11px 18px;font-size:14px;color:var(--paper);box-shadow:0 12px 34px rgba(0,0,0,.4);transition:opacity .2s var(--ease),transform .2s var(--ease)}
+  .toast.is-on{opacity:1;transform:translate(-50%,0)}
+
+  @media (max-width:1000px){
+    .sheet__head{display:none}
+    .row{grid-template-columns:26px 1fr auto;grid-template-areas:
+      "check main act"
+      ".     addr addr"
+      ".     rating rating"
+      ".     phone phone";
+      column-gap:14px;row-gap:9px;padding:22px 0;align-items:start}
+    .row__num{display:none}
+    .row__check{grid-area:check;margin-top:5px}
+    .row__main{grid-area:main}
+    .row__addr{grid-area:addr;margin-top:0;font-size:14.5px}
+    .row__rating{grid-area:rating;flex-direction:row;align-items:baseline;gap:8px;margin-top:2px}
+    .row__phone{grid-area:phone;justify-self:stretch;display:flex;align-items:center;justify-content:center;height:48px;margin-top:6px;border:1px solid var(--line-strong);border-radius:var(--r);background:var(--graphite)}
+    .row__phone:hover{border-color:var(--accent);color:var(--paper)}
+    .row__act{grid-area:act;align-self:start}
+    .row__act .btn{height:36px;padding:0 13px;font-size:13.5px}
+    .hero__tools{margin-left:0;width:100%}
+    .hero__tools .btn{flex:1 1 190px}
+  }
+  @media (max-width:560px){
+    .head__note{display:none}
+    .hero__meta{gap:18px}
+    .hero__tools{margin-top:4px}
+    .progress__reset{margin-left:auto}
+  }
+
+  @media print{
+    :root{--ink:#fff;--graphite:#fff;--steel:#ddd;--paper:#111;--dim:#333;--mute:#666;--line:rgba(0,0,0,.16);--line-strong:rgba(0,0,0,.3);--accent:#B33A0C;--accent-ink:#fff}
+    body{background:#fff;color:#111;font-size:12pt}
+    .head,.hero__tools,.row__act,.progress__reset,.toast{display:none!important}
+    .hero{padding:0 0 12pt}
+    h1{font-size:30pt}
+    .progress{margin:0 0 6pt;padding:0}
+    .progress__count{color:#111}
+    .row{grid-template-columns:18px 26px 1fr 90pt 120pt;gap:8pt;padding:9pt 0;break-inside:avoid}
+    .row__act{display:none}
+    .sheet__head{grid-template-columns:18px 26px 1fr 90pt 120pt}
+    .row__phone{border:0;height:auto;background:none;display:block;justify-self:start;text-align:left;margin:0}
+    .check__box{border-color:#111}
+    .check input:checked + .check__box{background:#111;border-color:#111}
+  }
+</style>
+</head>
+<body>
+
+<header class="head">
+  <div class="wrap head__in">
+    <a class="brand" href="./index.html">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" fill="#F4632B"/><path d="M14 47 32 17l18 30" fill="none" stroke="#14161A" stroke-width="7"/></svg>
+      Автосервисы · демо
+    </a>
+    <p class="head__note mono">Владивосток · <b>8 сервисов</b> · обзвон</p>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <p class="hero__kicker mono">Наряд на обзвон · 27.11.2026</p>
+    <h1>Восемь звонков <em>до обеда</em></h1>
+    <p class="hero__lead">Список собран по силе карточки 2ГИС: сверху те, у кого больше отзывов и выше рейтинг. Телефон набирается тапом, демо открывается в новой вкладке. Отмечайте тех, до кого дозвонились, — прогресс сохранится в этом браузере.</p>
+
+    <div class="hero__meta">
+      <p class="stat"><strong>8</strong><span>сервисов в списке</span></p>
+      <p class="stat"><strong>5,0</strong><span>у четырёх из восьми</span></p>
+      <div class="hero__tools">
+        <button class="btn btn--primary" type="button" id="copyAll">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="1.5"/><path d="M5 15V5a1 1 0 0 1 1-1h9"/></svg>
+          Скопировать телефоны
+        </button>
+        <button class="btn btn--ghost" type="button" id="printSheet">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 8V3h10v5M7 17H5a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-2"/><rect x="7" y="14" width="10" height="7"/></svg>
+          Печать
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sheet" aria-labelledby="listTitle">
+    <h2 class="sr" id="listTitle">Список автосервисов</h2>
+
+    <div class="progress">
+      <p class="progress__count"><b id="doneCount">0</b> / 8 дозвонено</p>
+      <div class="progress__bar" role="progressbar" aria-labelledby="doneCount" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0" id="bar"><i id="barFill"></i></div>
+      <button class="progress__reset" type="button" id="resetCalls">Сбросить</button>
+    </div>
+
+    <div class="sheet__head mono" aria-hidden="true">
+      <span></span><span>№</span><span>Сервис / адрес</span><span>2ГИС</span><span>Телефон</span><span style="text-align:right">Демо</span>
+    </div>
+
+    <ol class="list">
+      <li class="row" data-folder="svoy-avtoservis">
+        <label class="check row__check">
+          <input type="checkbox" data-call aria-label="Дозвонился: Свой автосервис">
+          <span class="check__box" aria-hidden="true"></span>
+        </label>
+        <p class="row__num mono" aria-hidden="true">01</p>
+        <div class="row__main">
+          <h3 class="row__name">Свой автосервис</h3>
+          <p class="row__addr">Волховская улица, 26а</p>
+        </div>
+        <p class="row__rating"><span class="num">5,0</span> <em>255 отзывов</em></p>
+        <a class="row__phone num" href="tel:+79025050626">+7 902 505-06-26</a>
+        <div class="row__act"><a class="btn btn--ghost btn--sm" href="./svoy-avtoservis/index.html" target="_blank" rel="noopener">Демо</a></div>
+      </li>
+
+      <li class="row" data-folder="holikorn">
+        <label class="check row__check">
+          <input type="checkbox" data-call aria-label="Дозвонился: Holikorn">
+          <span class="check__box" aria-hidden="true"></span>
+        </label>
+        <p class="row__num mono" aria-hidden="true">02</p>
+        <div class="row__main">
+          <h3 class="row__name">Holikorn</h3>
+          <p class="row__addr">3-я Поселковая улица, 7 ст1</p>
+        </div>
+        <p class="row__rating"><span class="num">5,0</span> <em>144 отзыва</em></p>
+        <a class="row__phone num" href="tel:+79025216583">+7 902 521-65-83</a>
+        <div class="row__act"><a class="btn btn--ghost btn--sm" href="./holikorn/index.html" target="_blank" rel="noopener">Демо</a></div>
+      </li>
+
+      <li class="row" data-folder="zheltyy-boks">
+        <label class="check row__check">
+          <input type="checkbox" data-call aria-label="Дозвонился: Желтый бокс">
+          <span class="check__box" aria-hidden="true"></span>
+        </label>
+        <p class="row__num mono" aria-hidden="true">03</p>
+        <div class="row__main">
+          <h3 class="row__name">Желтый бокс</h3>
+          <p class="row__addr">Сельская улица, 6а</p>
+        </div>
+        <p class="row__rating"><span class="num">4,9</span> <em>225 отзывов</em></p>
+        <a class="row__phone num" href="tel:+74232992929">+7 (423) 299-29-29</a>
+        <div class="row__act"><a class="btn btn--ghost btn--sm" href="./zheltyy-boks/index.html" target="_blank" rel="noopener">Демо</a></div>
+      </li>
+
+      <li class="row" data-folder="laboratoriya-masel">
+        <label class="check row__check">
+          <input type="checkbox" data-call aria-label="Дозвонился: Лаборатория Масел">
+          <span class="check__box" aria-hidden="true"></span>
+        </label>
+        <p class="row__num mono" aria-hidden="true">04</p>
+        <div class="row__main">
+          <h3 class="row__name">Лаборатория Масел</h3>
+          <p class="row__addr">Комсомольская улица, 10в</p>
+        </div>
+        <p class="row__rating"><span class="num">5,0</span> <em>59 отзывов</em></p>
+        <a class="row__phone num" href="tel:+79249406060">+7 924 940-60-60</a>
+        <div class="row__act"><a class="btn btn--ghost btn--sm" href="./laboratoriya-masel/index.html" target="_blank" rel="noopener">Демо</a></div>
+      </li>
+
+      <li class="row" data-folder="renome-service">
+        <label class="check row__check">
+          <input type="checkbox" data-call aria-label="Дозвонился: Renome service">
+          <span class="check__box" aria-hidden="true"></span>
+        </label>
+        <p class="row__num mono" aria-hidden="true">05</p>
+        <div class="row__main">
+          <h3 class="row__name">Renome service</h3>
+          <p class="row__addr">улица Адмирала Юмашева, 22в</p>
+        </div>
+        <p class="row__rating"><span class="num">4,9</span> <em>107 отзывов</em></p>
+        <a class="row__phone num" href="tel:+74232610450">+7 (423) 261-04-50</a>
+        <div class="row__act"><a class="btn btn--ghost btn--sm" href="./renome-service/index.html" target="_blank" rel="noopener">Демо</a></div>
+      </li>
+
+      <li class="row" data-folder="mvtekh">
+        <label class="check row__check">
+          <input type="checkbox" data-call aria-label="Дозвонился: МвТех">
+          <span class="check__box" aria-hidden="true"></span>
+        </label>
+        <p class="row__num mono" aria-hidden="true">06</p>
+        <div class="row__main">
+          <h3 class="row__name">МвТех</h3>
+          <p class="row__addr">Острогорная улица, 11а</p>
+        </div>
+        <p class="row__rating"><span class="num">5,0</span> <em>41 отзыв</em></p>
+        <a class="row__phone num" href="tel:+79242600626">+7 924 260-06-26</a>
+        <div class="row__act"><a class="btn btn--ghost btn--sm" href="./mvtekh/index.html" target="_blank" rel="noopener">Демо</a></div>
+      </li>
+
+      <li class="row" data-folder="avtoklinika">
+        <label class="check row__check">
+          <input type="checkbox" data-call aria-label="Дозвонился: Автоклиника">
+          <span class="check__box" aria-hidden="true"></span>
+        </label>
+        <p class="row__num mono" aria-hidden="true">07</p>
+        <div class="row__main">
+          <h3 class="row__name">Автоклиника</h3>
+          <p class="row__addr">Русская улица, 135 ст2</p>
+        </div>
+        <p class="row__rating"><span class="num">5,0</span> <em>38 отзывов</em></p>
+        <a class="row__phone num" href="tel:+79242330303">+7 924 233-03-03</a>
+        <div class="row__act"><a class="btn btn--ghost btn--sm" href="./avtoklinika/index.html" target="_blank" rel="noopener">Демо</a></div>
+      </li>
+
+      <li class="row" data-folder="temp">
+        <label class="check row__check">
+          <input type="checkbox" data-call aria-label="Дозвонился: Темп">
+          <span class="check__box" aria-hidden="true"></span>
+        </label>
+        <p class="row__num mono" aria-hidden="true">08</p>
+        <div class="row__main">
+          <h3 class="row__name">Темп</h3>
+          <p class="row__addr">Народный проспект, 27Б ст2</p>
+        </div>
+        <p class="row__rating"><span class="num">4,8</span> <em>370 отзывов</em></p>
+        <a class="row__phone num" href="tel:+74232453550">+7 (423) 245-35-50</a>
+        <div class="row__act"><a class="btn btn--ghost btn--sm" href="./temp/index.html" target="_blank" rel="noopener">Демо</a></div>
+      </li>
+    </ol>
+  </section>
+</main>
+
+<footer class="foot wrap">
+  <p>Все восемь страниц — самостоятельные демо-концепты без бэкенда. В футере каждой стоит пометка, что это не официальный сайт, а данные карточки 2ГИС взяты на 26.11.2026.</p>
+  <p>Эталон дизайна — <a href="./_etalon/index.html" target="_blank" rel="noopener">_etalon/index.html</a>. Рабочий справочник: <a href="https://2gis.ru/vladivostok" target="_blank" rel="noopener">2ГИС Владивосток</a>.</p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  var STORE = 'morning-call-demos-autoservice';
+  var rows = Array.prototype.slice.call(document.querySelectorAll('.row'));
+  var doneCount = document.getElementById('doneCount');
+  var bar = document.getElementById('bar');
+  var barFill = document.getElementById('barFill');
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+
+  function read() {
+    try { return JSON.parse(localStorage.getItem(STORE) || '{}') || {}; }
+    catch (e) { return {}; }
+  }
+  function write(state) {
+    try { localStorage.setItem(STORE, JSON.stringify(state)); } catch (e) {}
+  }
+  function paint() {
+    var done = rows.filter(function (r) { return r.classList.contains('is-done'); }).length;
+    doneCount.textContent = done;
+    barFill.style.width = (done / rows.length * 100) + '%';
+    bar.setAttribute('aria-valuenow', done);
+  }
+  function say(text) {
+    toastEl.textContent = text;
+    toastEl.classList.add('is-on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove('is-on'); }, 2200);
+  }
+
+  var state = read();
+  rows.forEach(function (row) {
+    var box = row.querySelector('[data-call]');
+    var folder = row.getAttribute('data-folder');
+    if (state[folder]) {
+      box.checked = true;
+      row.classList.add('is-done');
+    }
+    box.addEventListener('change', function () {
+      row.classList.toggle('is-done', box.checked);
+      state[folder] = box.checked;
+      write(state);
+      paint();
+    });
+  });
+  paint();
+
+  document.getElementById('resetCalls').addEventListener('click', function () {
+    state = {};
+    write(state);
+    rows.forEach(function (row) {
+      row.classList.remove('is-done');
+      row.querySelector('[data-call]').checked = false;
+    });
+    paint();
+    say('Отметки сброшены');
+  });
+
+  document.getElementById('printSheet').addEventListener('click', function () {
+    window.print();
+  });
+
+  document.getElementById('copyAll').addEventListener('click', function () {
+    var btn = this;
+    var lines = rows.map(function (row, i) {
+      var name = row.querySelector('.row__name').textContent.trim();
+      var phone = row.querySelector('.row__phone').textContent.trim();
+      var addr = row.querySelector('.row__addr').textContent.trim();
+      return (i + 1) + '. ' + name + ' — ' + phone + ' — ' + addr;
+    });
+    var text = 'Утренний обзвон, автосервисы Владивостока\n' + lines.join('\n');
+    function ok() {
+      btn.dataset.copied = '1';
+      say('Список с телефонами скопирован');
+      setTimeout(function () { delete btn.dataset.copied; }, 1800);
+    }
+    function fallback() {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); ok(); }
+      catch (e) { say('Не удалось скопировать — выделите вручную'); }
+      document.body.removeChild(ta);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(ok, fallback);
+    } else {
+      fallback();
+    }
+  });
+})();
+</script>
+</body>
+</html>
